@@ -3,6 +3,6 @@
 // è fatta per stare nelle app e nelle pagine, i dati restano protetti dalle regole RLS.
 // MAI mettere qui la chiave segreta ("service_role" / "secret").
 window.FGYM_CONFIG = {
-  supabaseUrl: 'INSERISCI_URL_PROGETTO',
-  supabaseAnonKey: 'INSERISCI_CHIAVE_PUBBLICA',
+  supabaseUrl: 'https://wlvvfhattmzooshmputj.supabase.co',
+  supabaseAnonKey: 'sb_publishable_BsdLKxKyBGkIejtKrmdoQg_wSnpPfuP',
 };
