@@ -66,6 +66,10 @@
   .esito .icona { width: 56px; height: 56px; border-radius: 50%; margin: 0 auto 16px; display: flex; align-items: center; justify-content: center; }
   .esito.ok .icona { background: var(--success-tint); color: var(--success-text); }
   .esito.ko .icona { background: var(--error-tint); color: var(--error-text); }
+  .apri {
+    display: flex; align-items: center; justify-content: center; width: 100%; height: 56px; border-radius: var(--radius-button);
+    background: var(--accent); color: var(--text-on-accent); font-weight: 700; text-decoration: none;
+  }
   [hidden] { display: none !important; }
 </style>
 </head>
@@ -98,6 +102,8 @@
     <div class="icona"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></div>
     <h1 data-t="fattoTitolo"></h1>
     <p data-t="fattoTesto"></p>
+    <!-- Apre soltanto l'app (schema fgym://): niente accesso automatico, l'app chiede la password. -->
+    <a class="apri" href="fgym://" data-t="apri"></a>
   </section>
 
   <section id="scaduto" class="esito ko" hidden>
@@ -124,6 +130,7 @@
       salvataggio: 'Salvataggio…',
       mostra: 'Mostra password',
       nascondi: 'Nascondi password',
+      apri: 'Apri F-Gym',
       fattoTitolo: 'Password aggiornata',
       fattoTesto: "Torna all'app e accedi con la nuova password.",
       scadutoTitolo: 'Link scaduto',
@@ -146,6 +153,7 @@
       salvataggio: 'Saving…',
       mostra: 'Show password',
       nascondi: 'Hide password',
+      apri: 'Open F-Gym',
       fattoTitolo: 'Password updated',
       fattoTesto: 'Go back to the app and sign in with your new password.',
       scadutoTitolo: 'Link expired',
